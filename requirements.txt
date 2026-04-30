@@ -6,3 +6,9 @@ pymysql
 matplotlib
 BeautifulSoup4
 lxml
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+networkx
